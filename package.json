@@ -1,0 +1,56 @@
+{
+  "name": "deep-vision",
+  "version": "1.0.0",
+  "description": "MCP server for vision/image analysis — powered by Agnes-2.0-Flash with ModelScope Qwen fallback",
+  "type": "module",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "deep-vision": "bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "vision",
+    "image-analysis",
+    "agnes-ai",
+    "modelscope",
+    "qwen",
+    "multimodal",
+    "claude",
+    "claude-code"
+  ],
+  "author": "wly-wf",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wly-wf/deep-vision.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wly-wf/deep-vision/issues"
+  },
+  "homepage": "https://github.com/wly-wf/deep-vision#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "openai": "^4.28.4",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
+}
